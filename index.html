@@ -1,0 +1,21 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Timer | Adi</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="timer-container">
+      <h1>Countdown Timer</h1>
+      <h2 style="color: #333">~ By Adii</h2>
+      <input type="number" id="minutes" placeholder="Enter minutes" />
+      <button id="startBtn" onclick="startCountdown()">Start Countdown</button>
+      <button id="pauseResumeBtn" onclick="togglePauseResume()">Pause</button>
+      <button id="stopTimerBtn" onclick="stopCountdown()">Stop timer</button>
+      <div class="countdown" id="countdown">00:00</div>
+    </div>
+    
+    <script src="script.js"></script>
+  </body>
+</html>
